@@ -1,0 +1,16 @@
+debt_rank,country_name,total_debt_usd_billions,pct_of_global_debt,cumulative_pct_global_debt
+1,China,285.79,9.75,9.75
+2,Brazil,280.62,9.57,19.32
+3,South Asia,247.61,8.44,27.76
+4,Least developed countries: UN classification,212.88,7.26,35.02
+5,Russian Federation,191.29,6.52,41.54
+6,IDA only,179.05,6.11,47.65
+7,Turkey,151.13,5.15,52.8
+8,India,133.63,4.56,57.36
+9,Mexico,124.6,4.25,61.61
+10,Indonesia,113.44,3.87,65.47
+11,Kazakhstan,88.24,3.01,68.48
+12,Colombia,72.82,2.48,70.97
+13,Thailand,64.92,2.21,73.18
+14,South Africa,58.41,1.99,75.17
+15,Romania,49.87,1.7,76.87
